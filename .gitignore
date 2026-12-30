@@ -1,0 +1,12 @@
+# Ignore raw/full datasets, keep only sample images
+data/*/*
+!data/*/sample_images/
+
+# Common Python / Jupyter junk
+.ipynb_checkpoints/
+__pycache__/
+.env
+*.h5
+*.pt
+*.pkl
+*.zip
