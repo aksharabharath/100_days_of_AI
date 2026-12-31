@@ -6,7 +6,6 @@ Tracking 100 daily AI/ML projects, experiments, and notebooks.
 
 Full datasets are excluded from this repository to keep it lightweight. Only 2–3 sample images per class are stored under `data/<dataset-name>/sample_images/`.
 
-- **MRI Brain Dataset (`data/mri-brain/`)**: [https://www.kaggle.com/datasets/sartajbhuvaji/brain-tumor-classification-mri/code]
 
 ## Progress Log
 
